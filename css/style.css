@@ -21,11 +21,11 @@ h1{
 
 @keyframes mover {
     0%{
-        left: 600px;
+        left: 10px;
 
     }
     100%{
-        right: 10000px;
+        left: -90px;
 
     }
 }
@@ -45,7 +45,7 @@ h1{
 }
 
 .pulando {
-    animation: pular 0.5s;
+    animation: pular 1s;
 }
 
 #sonic{
