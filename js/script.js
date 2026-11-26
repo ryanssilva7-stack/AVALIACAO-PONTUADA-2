@@ -10,13 +10,19 @@ function controlar(evento) {
     if (evento.key == 'ArrowLeft' && posicao > 0) {
         posicao = posicao - 10
     }
-}
+
 if (evento.key == 'ArrowRight' && posicao < 500) {
     posicao = posicao + 10
 }
 
 if (evento.key == 'ArrowUp') {
-    
+    boneco.classList.add('pulando')
 }
 
 boneco.style.left = posicao + 'px'
+
+}
+
+function parar() {
+    boneco.classList.remove('pulando')
+}
