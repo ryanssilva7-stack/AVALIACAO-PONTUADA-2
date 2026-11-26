@@ -19,13 +19,6 @@ h1{
     
 }
 
-#obstculo{
-    background-color: red;
-    height: 160px;
-    bottom: 0px;
-    left: -100px;
-}
-
 @keyframes mover {
     0%{
         left: 600px;
