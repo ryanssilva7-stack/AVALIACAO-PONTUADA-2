@@ -27,11 +27,11 @@ h1{
 
 @keyframes mover {
     0%{
-        left: 600px;
+        left: 10px;
 
     }
     100%{
-        left: -30px;
+        left: -90px;
 
     }
 }

@@ -13,7 +13,7 @@ function controlar(evento) {
         posicao = posicao - 10
     }
 
-if (evento.key == 'ArrowRight' && posicao < 500) {
+if (evento.key == 'ArrowRight' && posicao < 1800) {
     posicao = posicao + 10
 }
 
