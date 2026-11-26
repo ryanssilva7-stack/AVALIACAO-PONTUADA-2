@@ -12,9 +12,14 @@ h1{
  
 #boneco{
     background: black;
+    height: 110px;
+    width: 116px;
+    position: absolute;
+    bottom: 190px;
     
 }
 
-/* #sonic{
-    height: ;
-} */
+#sonic{
+    height: 110px;
+}
+
