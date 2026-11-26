@@ -12,6 +12,10 @@ h1{
  
 #boneco{
     background: black;
+    height: 110px;
+    width: 116px;
+    position: absolute;
+    bottom: 190px;
     
 }
 
@@ -49,3 +53,7 @@ h1{
 .pulando {
     animation: pular 0.5s;
 }
+#sonic{
+    height: 110px;
+}
+
