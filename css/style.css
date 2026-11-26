@@ -1,1 +1,20 @@
-*
+ body{
+    background-image: url(../img/mapa.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    color: yellow;
+ }
+h1{
+    margin-left: 43%;
+}
+ 
+#boneco{
+    background: black;
+    
+}
+
+#sonic{
+    height: ;
+}
