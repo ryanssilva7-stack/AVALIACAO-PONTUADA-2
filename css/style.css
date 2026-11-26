@@ -19,11 +19,12 @@ h1{
     
 }
 
-/* #sonic{
-    height: ;
-} */
-
-
+#obstculo{
+    background-color: red;
+    height: 160px;
+    bottom: 0px;
+    left: -100px;
+}
 
 @keyframes mover {
     0%{
@@ -38,21 +39,22 @@ h1{
 
 @keyframes pular{
     0%{
-        bottom: 0px;
+        bottom: 190px;
     }
     50%{
-        bottom: 70px;
+        bottom: 260px;
 
     }
     100%{
-        bottom: 0px;
+        bottom: 190px;
     }
 
 }
 
 .pulando {
-    animation: pular 0.5s;
+    animation: pular 1s;
 }
+
 #sonic{
     height: 110px;
 }
